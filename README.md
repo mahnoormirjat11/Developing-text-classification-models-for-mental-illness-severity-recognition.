@@ -1,0 +1,2 @@
+# Developing-text-classification-models-for-mental-illness-severity-recognition.
+This project focuses on developing machine learning and deep learning models to classify and predict the severity of mental illness based on textual data, such as social media posts, clinical notes, or user-generated content. The goal is to assist in early detection and provide insights into mental health conditions by analyzing linguistic patterns
